@@ -1,0 +1,57 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    box-shadow: 0 1px 3px -2px black;
+    margin-bottom: 1px;
+    background: white;
+}
+
+.nav-logo{
+    width: 200px;
+    margin-left: 60px;
+}
+.nav-profile{
+    width: 75px;
+}
+
+.navbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    height: 80px; /* Adjust height as needed */
+    background-color: #fff;
+  }
+  
+  .nav-logo {
+    height: 50px;
+    z-index: 1;
+  }
+  
+  .nav-profile {
+    margin-left: auto;
+    height: 40px;
+  }
+  
+  .img {
+    position: absolute;
+    top: 4;
+    left: 1; /* or wherever you want it to overlap */
+    height: 70px;
+    z-index: 2; /* Higher than .nav-logo to overlap */
+    pointer-events: none; /* optional: lets clicks pass through */
+  }
+  
+@media(max-width:800px){
+    .navbar{
+        padding: 15px 30px;
+    } 
+    .nav-logo{
+        width: 150px;
+    }
+    .nav-profile{
+        width: 60px;
+    }
+}

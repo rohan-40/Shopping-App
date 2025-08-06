@@ -1,0 +1,122 @@
+/* Container for the whole checkout form */
+.checkout-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for the form */
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Title styling */
+.checkout-form h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Card element container */
+.card-element-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Label for card input */
+.card-element-container label {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Styling for the Stripe Card Element */
+.card-element {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 15px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.card-element:focus {
+  border-color: #4CAF50;
+}
+
+/* Error message styling */
+.error-message {
+  color: red;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Button styling */
+.pay-button {
+  padding: 14px 24px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.pay-button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.pay-button.processing {
+  background-color: #FF9800;
+}
+
+.pay-button:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+
+/* Spinner when processing */
+.loading-spinner {
+  display: inline-block;
+  font-size: 18px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .checkout-form-container {
+    padding: 20px;
+  }
+
+  .checkout-form h2 {
+    font-size: 22px;
+  }
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 480px) {
+  .pay-button {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+
+  .checkout-form h2 {
+    font-size: 20px;
+  }
+}
